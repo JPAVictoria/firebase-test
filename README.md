@@ -20,6 +20,30 @@ You can start editing the page by modifying `app/page.js`. The page auto-updates
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Electron
+
+This project is also configured to run as a desktop application using Electron.
+
+### Development
+
+To run the app in development mode with Electron, use the following command:
+
+```bash
+npm run electron:dev
+```
+
+This will start the Next.js development server and open the Electron app.
+
+### Building
+
+To build the Electron app for your current platform, run the following command:
+
+```bash
+npm run electron:build
+```
+
+The built application will be located in the `dist` directory.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
